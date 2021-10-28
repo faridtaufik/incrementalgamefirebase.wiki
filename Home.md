@@ -145,3 +145,6 @@
 4.2	 Activity Diagram
 
  ![Activity Diagram](https://www.notion.so/Class-Diagram-Activity-Diagram-131452ccfeda49ab974119789f5b3bf9#e71541e6effe444282edefd2ee740b4d)
+
+Link Notion Class Diagram & Activity Diagram
+https://www.notion.so/Class-Diagram-Activity-Diagram-131452ccfeda49ab974119789f5b3bf9
