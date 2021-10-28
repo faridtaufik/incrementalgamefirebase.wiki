@@ -1,5 +1,5 @@
-                                                                    Technical Design Document
-                                                                   [Incremental Game Firebase]
+                                              Technical Design Document
+                                              [Incremental Game Firebase]
 
  
                     Content version history
