@@ -86,7 +86,8 @@
 3.1	Button Klik Objek
 
         Penjelasan fitur dan problem yang dihadapi, dan solusinya
-	Pada game, objek-objek seperti Coin, Upgrade dan Achievement akan terpengaruh pada Klik Button, sehingga Button Coin, Upgrade tidak akan bisa di 
+	Pada game, objek-objek seperti Coin, Upgrade dan Achievement akan terpengaruh pada Klik Button, 
+    sehingga Button Coin, Upgrade tidak akan bisa di 
     klik, ketika dimainkan
 
 3.1.1	Implementation 1 - Physics 2D Unity 
