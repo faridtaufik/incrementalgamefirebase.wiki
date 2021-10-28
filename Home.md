@@ -21,9 +21,9 @@
 
 1.1	Purpose & Objective
 
-	    Incremental Game ditargetkan untuk pemain casual, terutama penggemar game Tap tap agar dapat dimainkan di sela-sela aktifitas para pemain.
-        Target utama dalam game ini adalah untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Di game ini akan menggunakan 
-        elemen tap-tap untuk menghasilkan gold yang memperkaya player.
+	      Incremental Game ditargetkan untuk pemain casual, terutama penggemar game Tap tap agar dapat dimainkan di sela-sela aktifitas para pemain.
+     Target utama dalam game ini adalah untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Di game ini akan menggunakan 
+     elemen tap-tap untuk menghasilkan gold yang memperkaya player.
 
 
 1.2	 Project Scope
@@ -45,26 +45,30 @@
 
 2.2	Tools Used
 
-                | Users	         |  Tool	                | Use
-                | Programming	 |  Java SDK	                | Jdk_v8.3.0 dan Jre_v8.3.0
-                | Programming	 |  Unity	                | Ver 2018.3.3f1
-                | Programming	 |  Unity Setup Android Support	| Ver 2018.3.3f1
-                | Programming	 |  Firebase Analiytics &Storage |	Dotnet4 v8.3.0
+                | Users	         |  Tool	                 | Use                       |
+                |____________________|_______________________________|___________________________|
+                | Programming	 |  Java SDK	                 | Jdk_v8.3.0 dan Jre_v8.3.0 |
+                | Programming	 |  Unity	                 | Ver 2018.3.3f1            |
+                | Programming	 |  Unity Setup Android Support	 | Ver 2018.3.3f1            |
+                | Programming	 |  Firebase Analiytics &Storage |	Dotnet4 v8.3.0       |
 		
 		
 
 2.3	Engines & Middleware
-Deskripsi mengenai engine yang akan digunakan dan middleware jika bila diperlukan
 
-Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan.
+          Deskripsi mengenai engine yang akan digunakan dan middleware jika bila diperlukan.
+     Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah 
+     pengerjaan.
+
 2.4	File Format
-File type	Extension	Description
-Assets	.png	Image used in game
-Code Script	.cs	Game Script
-SFX	.mp3/.ogg	Sound in game
-SDK	.json	Google services/Implementation game
-into firebase
-Build	.apk	StandAlone Application Android
+
+       | File type   | Extension | Description                                       |
+       |_____________|___________|___________________________________________________|
+       | Assets      | .png      | Image used in game                                |
+       | Code Script | .cs       | Game Script                                       |
+       | SFX	 | .mp3/.ogg | Sound in game                                     |
+       | SDK	 | .json     | Google services/Implementation game into firebase |
+       | Build	 |.apk	     | StandAlone Application Android                    |
 
 2.5	Technical Code
 2.5.1	Technical specification
