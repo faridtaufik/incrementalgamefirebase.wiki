@@ -131,6 +131,8 @@
 
 4.1	 Class Diagram
 
+[Class Diagram](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a2064c3-8774-4cb2-85be-ddd9ec660efa/Untitled.png)
+
  https://scratched-waitress-02f.notion.site/Class-Diagram-Activity-Diagram-131452ccfeda49ab974119789f5b3bf9
 
 
