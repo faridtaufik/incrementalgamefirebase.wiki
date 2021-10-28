@@ -1,4 +1,4 @@
-                                              Technical Design Document
+                                               Technical Design Document
                                               [Incremental Game Firebase]
 
  
@@ -71,41 +71,64 @@
        | Build	 |.apk	     | StandAlone Application Android                    |
 
 2.5	Technical Code
+
 2.5.1	Technical specification
-Type	Description
-Platform :	Android Mobile
-Programming Language :	C#
-OS Version :	Android 4.1 API Level 16
+
+       | Type	          | Description              |
+       |______________________|__________________________|
+       | Platform             | Android Mobile           |
+       | Programming Language | C#                       |
+       | OS Version           | Android 4.1 API Level 16 |
 
  
 3	Technical Feature
+
 3.1	Button Klik Objek
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
-	Pada game, objek-objek seperti Coin, Upgrade dan Achievement akan terpengaruh pada Klik Button, sehingga Button Coin, Upgrade tidak akan bisa di klik, ketika dimainkan
-3.1.1	Implementation 1 - Physics 2D Unity  
-Technical klik untuk menyelesaikan fitur ini.
-	Setiap game object akan diberikan komponen Rigidbody2D. Komponen ini akan mensimulasikan Physics2d pada Unity, termasuk dengan gaya gravitasi.
+
+        Penjelasan fitur dan problem yang dihadapi, dan solusinya
+	Pada game, objek-objek seperti Coin, Upgrade dan Achievement akan terpengaruh pada Klik Button, sehingga Button Coin, Upgrade tidak akan bisa di 
+    klik, ketika dimainkan
+
+3.1.1	Implementation 1 - Physics 2D Unity 
+ 
+        Technical klik untuk menyelesaikan fitur ini.
+	Setiap game object akan diberikan komponen Rigidbody2D. Komponen ini akan mensimulasikan Physics2d pada Unity, 
+    termasuk dengan gaya gravitasi.
+
 3.1.2	Solution 2
-Technical klik lainnya yang dapat digunakan untuk menyelesaikan fitur yang ada
-Ex.
-	Membuat script yang akan mensimulasikan pengklikan dengan mengimplementasikan rumus fisika ke dalam script dan menambahkan script ke setiap game object.
+
+        Technical klik lainnya yang dapat digunakan untuk menyelesaikan fitur yang ada Ex.
+	Membuat script yang akan mensimulasikan pengklikan dengan mengimplementasikan rumus fisika ke dalam script 
+    dan menambahkan script ke setiap game object.
+
 3.1.3	Selected Implementation
-Solusi yang dipilih dan alasannya
-	Physics2D dari Unity akan digunakan untuk mensimulasikan pengklikan pada setiap objek game yang membutuhkan. Dengan menggunakan Rigidbody2D, selain Klik, kita juga dapat mengatur komponen physics lainnya dari sebuah objek, misalnya Notifikasi Achievement ketika button upgrade/membuka objek lain.
+
+        Solusi yang dipilih dan alasannya
+	    Physics2D dari Unity akan digunakan untuk mensimulasikan pengklikan pada setiap objek game yang membutuhkan. Dengan menggunakan Rigidbody2D, 
+    selain Klik, kita juga dapat mengatur komponen physics lainnya dari sebuah objek, misalnya Notifikasi Achievement ketika button upgrade/membuka 
+    objek lain.
+
 3.2	Coin
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
+
+        Penjelasan fitur dan problem yang dihadapi, dan solusinya
 	Pada game ini, kita akan menggambarkan Coin Ketika di klik.
+
 3.2.1	Implementation 1 - Instantiate image object  
+
 	Image dari Coin akan diinisiasi dengan menginisiasi objek baru yang memiliki komponen image dari Coin setiap x seconds.
+
 3.2.2	Implementation 2 - Coin renderer
+
 	Menambahkan komponen CoinRenderer pada Coin yang akan kita klik agar menambah suatu objek angka yang akan menaikan gelar/jabatan
 
-
 3.2.3	Selected Implementation
-Solusi yang dipilih dan alasannya
-	Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan Coin yang diinginkan bersifat statis (tidak terus bergerak mengikuti Coin). Selain itu ukuran Coin yang dihasilkan oleh CoinRenderer lebih mudah untuk diubah sesuai dengan ukuran yang diinginkan.
+
+        Solusi yang dipilih dan alasannya
+	Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan Coin yang diinginkan bersifat statis (tidak terus 
+    bergerak mengikuti Coin). Selain itu ukuran Coin yang dihasilkan oleh CoinRenderer lebih mudah untuk diubah sesuai dengan ukuran yang diinginkan.
 
 4	Technical Design
+
 4.1	 Class Diagram
 
  https://scratched-waitress-02f.notion.site/Class-Diagram-Activity-Diagram-131452ccfeda49ab974119789f5b3bf9
