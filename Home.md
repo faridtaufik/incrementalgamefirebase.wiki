@@ -8,9 +8,9 @@
            |________________|_______|_________|_______________________________________________________________|
            | 03-10-2021	|  0.0	|  Farid  |  Update README.md                                             |
            | 03-10-2021	|  0.0	|  Farid  |  Initial Document Project di bagian                           |
-           |               |       |         |  Branches.                                                     |
+           |                |       |         |  Branches.                                                    |
            | 03-10-2021	|  1.0	|  Farid  |  Initial Commit Assets Build Gameplay Incremental Firebase di |
-           |               |       |         |  bagian Releases.                                              |
+           |                |       |         |  bagian Releases.                                             |
 
 1	Introduction
 
