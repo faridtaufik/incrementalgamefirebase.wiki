@@ -109,7 +109,7 @@
 
 3.1.3	Selected Implementation
 
-        Solusi yang dipilih dan alasannya
+    Solusi yang dipilih dan alasannya
 
     Physics2D dari Unity akan digunakan untuk mensimulasikan pengklikan pada setiap objek game 
     yang membutuhkan. Dengan menggunakan Rigidbody2D, selain Klik, kita juga dapat mengatur komponen 
@@ -117,23 +117,23 @@
 
 3.2	Coin
 
-        Penjelasan fitur dan problem yang dihadapi, dan solusinya
-	Pada game ini, kita akan menggambarkan Coin Ketika di klik.
+    Penjelasan fitur dan problem yang dihadapi, dan solusinya
+    Pada game ini, kita akan menggambarkan Coin Ketika di klik.
 
 3.2.1	Implementation 1 - Instantiate image object  
 
-	Image dari Coin akan diinisiasi dengan menginisiasi objek baru yang memiliki komponen image 
-        dari Coin setiap x seconds.
+    Image dari Coin akan diinisiasi dengan menginisiasi objek baru yang memiliki komponen image 
+    dari Coin setiap x seconds.
 
 3.2.2	Implementation 2 - Coin renderer
 
-	Menambahkan komponen CoinRenderer pada Coin yang akan kita klik agar menambah suatu objek 
-        angka yang akan menaikan gelar/jabatan
+    Menambahkan komponen CoinRenderer pada Coin yang akan kita klik agar menambah suatu objek 
+    angka yang akan menaikan gelar/jabatan
 
 3.2.3	Selected Implementation
 
-        Solusi yang dipilih dan alasannya
-	Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan 
+    Solusi yang dipilih dan alasannya
+    Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan 
     Coin yang diinginkan bersifat statis (tidak terus bergerak mengikuti Coin). Selain itu ukuran Coin 
     yang dihasilkan oleh CoinRenderer lebih mudah untuk diubah sesuai dengan ukuran yang diinginkan.
 
