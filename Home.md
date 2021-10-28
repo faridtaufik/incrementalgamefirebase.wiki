@@ -14,16 +14,19 @@
 
 1	Introduction
 
-	     Incremental game merupakan sebuah game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya.
-    Inzcremental, juga dikenal sebagai game clicker , game mengklik (di PC) atau game ketuk (di game seluler),adalah video game yang gameplaynya terdiri
-    dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. " Penggilingan " ini menghasilkan mata uang dalam game 
-    pemain yang dapat digunakan untuk meningkatkan tingkat perolehan mata uang.
+	     Incremental game merupakan sebuah game dimana player bertujuan untuk mengupgrade setiap resource
+    yang ada untuk selalu memajukan progress-nya.
+    Inzcremental, juga dikenal sebagai game clicker , game mengklik (di PC) atau game ketuk (di game seluler),
+    adalah video game yang gameplaynya terdiri
+    dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. " Penggilingan " ini 
+    menghasilkan mata uang dalam game pemain yang dapat digunakan untuk meningkatkan tingkat perolehan mata uang.
 
 1.1	Purpose & Objective
 
-	      Incremental Game ditargetkan untuk pemain casual, terutama penggemar game Tap tap agar dapat dimainkan di sela-sela aktifitas para pemain.
-     Target utama dalam game ini adalah untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Di game ini akan menggunakan 
-     elemen tap-tap untuk menghasilkan gold yang memperkaya player.
+	      Incremental Game ditargetkan untuk pemain casual, terutama penggemar game Tap tap agar dapat 
+     dimainkan di sela-sela aktifitas para pemain.
+     Target utama dalam game ini adalah untuk mengupgrade setiap resource yang ada untuk selalu memajukan 
+     progress-nya. Di game ini akan menggunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player.
 
 
 1.2	 Project Scope
@@ -57,7 +60,8 @@
 2.3	Engines & Middleware
 
           Deskripsi mengenai engine yang akan digunakan dan middleware jika bila diperlukan.
-     Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah 
+     Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan 
+     fitur Physics2D dari Unity untuk mempermudah 
      pengerjaan.
 
 2.4	File Format
@@ -92,21 +96,22 @@
 3.1.1	Implementation 1 - Physics 2D Unity 
  
         Technical klik untuk menyelesaikan fitur ini.
-	Setiap game object akan diberikan komponen Rigidbody2D. Komponen ini akan mensimulasikan Physics2d pada Unity, 
+	Setiap game object akan diberikan komponen Rigidbody2D. Komponen ini akan mensimulasikan
+    Physics2d pada Unity, 
     termasuk dengan gaya gravitasi.
 
 3.1.2	Solution 2
 
         Technical klik lainnya yang dapat digunakan untuk menyelesaikan fitur yang ada Ex.
-	Membuat script yang akan mensimulasikan pengklikan dengan mengimplementasikan rumus fisika ke dalam script 
-    dan menambahkan script ke setiap game object.
+	Membuat script yang akan mensimulasikan pengklikan dengan mengimplementasikan rumus fisika 
+    ke dalam script dan menambahkan script ke setiap game object.
 
 3.1.3	Selected Implementation
 
         Solusi yang dipilih dan alasannya
-	    Physics2D dari Unity akan digunakan untuk mensimulasikan pengklikan pada setiap objek game yang membutuhkan. Dengan menggunakan Rigidbody2D, 
-    selain Klik, kita juga dapat mengatur komponen physics lainnya dari sebuah objek, misalnya Notifikasi Achievement ketika button upgrade/membuka 
-    objek lain.
+	    Physics2D dari Unity akan digunakan untuk mensimulasikan pengklikan pada setiap objek game 
+    yang membutuhkan. Dengan menggunakan Rigidbody2D, selain Klik, kita juga dapat mengatur komponen 
+    physics lainnya dari sebuah objek, misalnya Notifikasi Achievement ketika button upgrade/membuka objek lain.
 
 3.2	Coin
 
@@ -115,17 +120,20 @@
 
 3.2.1	Implementation 1 - Instantiate image object  
 
-	Image dari Coin akan diinisiasi dengan menginisiasi objek baru yang memiliki komponen image dari Coin setiap x seconds.
+	Image dari Coin akan diinisiasi dengan menginisiasi objek baru yang memiliki komponen image 
+        dari Coin setiap x seconds.
 
 3.2.2	Implementation 2 - Coin renderer
 
-	Menambahkan komponen CoinRenderer pada Coin yang akan kita klik agar menambah suatu objek angka yang akan menaikan gelar/jabatan
+	Menambahkan komponen CoinRenderer pada Coin yang akan kita klik agar menambah suatu objek 
+        angka yang akan menaikan gelar/jabatan
 
 3.2.3	Selected Implementation
 
         Solusi yang dipilih dan alasannya
-	Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan Coin yang diinginkan bersifat statis (tidak terus 
-    bergerak mengikuti Coin). Selain itu ukuran Coin yang dihasilkan oleh CoinRenderer lebih mudah untuk diubah sesuai dengan ukuran yang diinginkan.
+	Inisiasi gameobject dengan image Coin akan digunakan Ketika coin di klik. Hal ini dikarenakan 
+    Coin yang diinginkan bersifat statis (tidak terus bergerak mengikuti Coin). Selain itu ukuran Coin 
+    yang dihasilkan oleh CoinRenderer lebih mudah untuk diubah sesuai dengan ukuran yang diinginkan.
 
 4	Technical Design
 
