@@ -5,12 +5,12 @@
                     Content version history
 
                     | Time	        |  Ver	|  Author |  Changes/improvement                                          |
-                    |_________________________________________________________________________________________________|
-                    | 03-10-2021	|  0.0	|  Farid  |  Update README.md
-                    | 03-10-2021	|  0.0	|  Farid  |  Initial Document Project di bagian
-                    |                                 |  Branches.
-                    | 03-10-2021	|  1.0	|  Farid  |  Initial Commit Assets Build Gameplay Incremental Firebase di
-                    |               |       |         |  bagian Releases.
+                    |_______________|_______|_________|_______________________________________________________________|
+                    | 03-10-2021	|  0.0	|  Farid  |  Update README.md                                             |
+                    | 03-10-2021	|  0.0	|  Farid  |  Initial Document Project di bagian                           |
+                    |               |       |         |  Branches.                                                    |
+                    | 03-10-2021	|  1.0	|  Farid  |  Initial Commit Assets Build Gameplay Incremental Firebase di |
+                    |               |       |         |  bagian Releases.                                             |
 
 1	Introduction
 
@@ -45,11 +45,11 @@
 
 2.2	Tools Used
 
-                Users	 |  Tool	                        Use
-                Programming	 |  Java SDK	                Jdk_v8.3.0 dan Jre_v8.3.0
-                Programming	 |  Unity	                        Ver 2018.3.3f1
-                Programming	 |  Unity Setup Android Support	Ver 2018.3.3f1
-                Programming	 |  Firebase Analiytics &Storage	Dotnet4 v8.3.0
+                | Users	         |  Tool	                | Use
+                | Programming	 |  Java SDK	                | Jdk_v8.3.0 dan Jre_v8.3.0
+                | Programming	 |  Unity	                | Ver 2018.3.3f1
+                | Programming	 |  Unity Setup Android Support	| Ver 2018.3.3f1
+                | Programming	 |  Firebase Analiytics &Storage |	Dotnet4 v8.3.0
 		
 		
 
