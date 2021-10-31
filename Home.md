@@ -53,7 +53,7 @@
                 | Programming	 |  Java SDK	                 | Jdk_v8.3.0 dan Jre_v8.3.0 |
                 | Programming	 |  Unity	                 | Ver 2018.3.3f1            |
                 | Programming	 |  Unity Setup Android Support	 | Ver 2018.3.3f1            |
-                | Programming	 |  Firebase Analiytics &Storage |	Dotnet4 v8.3.0       |
+                | Programming	 |  Firebase Analiytics &Storage | Dotnet4 v8.3.0       |
 		
 		
 
